@@ -1,11 +1,175 @@
-last_updated: '2026-11-22'
-total_publications: 1360
+last_updated: '2026-11-29'
+total_publications: 1380
 sections:
   Papers:
+  - title: 'Energy Fracture and Information Geometry: Effective Descent, Dually Flat
+      Markets and the Portfolio Fisher Metric after the 2026 Strait of Hormuz Closure'
+    authors: &id001
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24641519
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24641519
+    zenodo_url: https://zenodo.org/records/24641519
+  - title: 'Agentic Cognitive Ownership under Information Geometry and Consciousness
+      Theories: A Critical Synthesis of Osmani''s Framework'
+    authors: &id002
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24640366
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24640366
+    zenodo_url: https://zenodo.org/records/24640366
+  - title: 'Bridging Biological Efficiency and Neuromorphic Computation: Metal and
+      Molecular Phase States, Neural Network Redesign, and Implications for AI Factories'
+    authors: &id003
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24636394
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24636394
+    zenodo_url: https://zenodo.org/records/24636394
+  - title: 'Electro-Thermal Demand, Conventional Energy Supply, and Effective Descent
+      for a Sovereign AI Factory in Bangladesh (2027–2035): Coupling Sheaf-Theoretic
+      Grid Security with Thermodynamics-Constrained Compute Architecture in the Post-Hormuz
+      Era'
+    authors: &id004
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24629806
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24629806
+    zenodo_url: https://zenodo.org/records/24629806
+  - title: Electro-Thermal Demand, Conventional Energy Supply, and Effective Descent
+      for a Sovereign AI Factory in Bangladesh (2027–2035)
+    authors: &id005
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24629430
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24629430
+    zenodo_url: https://zenodo.org/records/24629430
+  - title: 'Bangladesh Sovereign AI Factory (BSAIF): An Investment-Grade Architecture
+      for Strategic Autonomy, Grid-Interactive Compute, and Post-LDC Competitiveness'
+    authors: &id006
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24597819
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24597819
+    zenodo_url: https://zenodo.org/records/24597819
+  - title: 'Regional Cooperation as Effective Descent: Continuous Correction, Energy-Output
+      Dynamics, and Short-Term Diversification after the 2026 Strait of Hormuz Fracture'
+    authors: &id007
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24587228
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24587228
+    zenodo_url: https://zenodo.org/records/24587228
+  - title: 'Regional Cooperation as Effective Descent: Continuous Correction, a Balanced
+      Energy Mix, and Short-Term Diversification after the 2026 Hormuz Test'
+    authors: &id008
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24584619
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24584619
+    zenodo_url: https://zenodo.org/records/24584619
+  - title: 'Muted Distillation, Agentic Epistemologies, and the August 2027 Horizon:
+      A Critical Synthesis of Token-Efficient Agent Training, Emerging Knowledge Frameworks,
+      and Cryptographic Timelines'
+    authors: &id009
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24584106
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24584106
+    zenodo_url: https://zenodo.org/records/24584106
+  - title: 'Architectures of Sovereign AI in the Neural Age: Epistemic Agency, Managed
+      Interdependence, and an Empirical Stress-Test of the 2027 Horizon'
+    authors: &id010
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24548002
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24548002
+    zenodo_url: https://zenodo.org/records/24548002
+  - title: 'Architectures of Sovereign AI in the Neural Age: Epistemic Agency, Managed
+      Interdependence, and the 2027 Horizon'
+    authors: &id011
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24547226
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24547226
+    zenodo_url: https://zenodo.org/records/24547226
+  - title: 'Digital Twins for AI Factories: An Information-Geometric and Sovereign-Compute
+      Framework for Planning, Energy-Constrained Operation and Lifecycle Optimisation'
+    authors: &id012
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24544080
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24544080
+    zenodo_url: https://zenodo.org/records/24544080
+  - title: 'Palimpsestic Sovereignty: Data Security, Memory Theft, and Cognitive Data
+      Wars in the Long-Horizon Agentic Era'
+    authors: &id013
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24490333
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24490333
+    zenodo_url: https://zenodo.org/records/24490333
+  - title: 'Residual Risk and Contestable Deployment: Post-Quantum Erasure, Authorized-Action
+      Boundaries, and Dual-Core Statecraft in Practice'
+    authors: &id014
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24489809
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24489809
+    zenodo_url: https://zenodo.org/records/24489809
+  - title: 'Palimpsestic Sovereignty: The Security Trilemma, Expanded Attack Vectors,
+      and Case-Study Annexes'
+    authors: &id015
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24487001
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24487001
+    zenodo_url: https://zenodo.org/records/24487001
+  - title: 'Palimpsestic Sovereignty: The Security Trilemma, Data Warfare, and Data
+      Security in the Long-Horizon Agentic Era'
+    authors: &id016
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24486905
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24486905
+    zenodo_url: https://zenodo.org/records/24486905
+  - title: 'Governing Palimpsestic Memory: Implications and Synthesis across the Epistemic
+      Vertical'
+    authors: &id017
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24477507
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24477507
+    zenodo_url: https://zenodo.org/records/24477507
+  - title: 'Palimpsestic Memory for Long-Horizon Agents: A Formal Model and Architectural
+      Proposal'
+    authors: &id018
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24477488
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24477488
+    zenodo_url: https://zenodo.org/records/24477488
+  - title: 'Epistemic Architectures of Agent Memory: From Index-Free Logs to Governed
+      Consolidation'
+    authors: &id019
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24471183
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24471183
+    zenodo_url: https://zenodo.org/records/24471183
+  - title: 'Organised Data Warriors and Contestable Security Constructors under Permanent
+      Systemic Instability: Operational Architectures, Attribution Economies, and
+      Dual-Core Containment (Volume II)'
+    authors: &id020
+    - Dr. Syed Muntasir Mamun
+    url: https://zenodo.org/records/24433738
+    thumbnail_url: ''
+    doi: 10.5281/zenodo.24433738
+    zenodo_url: https://zenodo.org/records/24433738
   - title: 'Data Marauders and Organised Data Warriors for Hire in the Liquid Order:
       From Historical Private Force to Algorithmic Neo-Contractors and the Rise of
       Contestable Security Constructors'
-    authors: &id001
+    authors: &id021
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24425707
     thumbnail_url: ''
@@ -14,7 +178,7 @@ sections:
   - title: 'On Recent Claims Concerning the Riemann Hypothesis and the Generalized
       Riemann Hypothesis: A Comparative Analysis of the Alpöge–Claude Formalization
       and the Masullo Manuscript (November 2026)'
-    authors: &id002
+    authors: &id022
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24419483
     thumbnail_url: ''
@@ -22,7 +186,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24419483
   - title: 'Global Weapons Production, Autonomous Systems, and Resilient Kill-Web
       Architectures: A Comprehensive Academic Survey'
-    authors: &id003
+    authors: &id023
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24397171
     thumbnail_url: ''
@@ -31,7 +195,7 @@ sections:
   - title: 'Production, Trade and Localisation of Autonomous Weapons Systems under
       Liquid Statecraft: Decentralised Customisation, Sovereign AI for Unit-Level
       Autonomy, and Resilient Communications Architectures'
-    authors: &id004
+    authors: &id024
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24393495
     thumbnail_url: ''
@@ -39,7 +203,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24393495
   - title: 'Beyond the Westphalian Monopoly: Trans-Sovereign Force, Algorithmic Neo-Contractors,
       and the Architecture of Liquid Statecraft'
-    authors: &id005
+    authors: &id025
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24384911
     thumbnail_url: ''
@@ -48,7 +212,7 @@ sections:
   - title: 'Catallactic Statecraft in Tokenised Subsistence Economies: The Structural
       Failure of Keynesian and Monetarist Stabilisation, Austrian Capital-Structure
       Mechanics, Dual-Core Finance, and EPI–EVI Boundary Governance'
-    authors: &id006
+    authors: &id026
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24378928
     thumbnail_url: ''
@@ -56,7 +220,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24378928
   - title: 'The Liquid Sovereign: Flow Sovereignty, the Reserve of Humanity and the
       Defence of Republics in Post-Westphalian Cartographies'
-    authors: &id007
+    authors: &id027
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24378053
     thumbnail_url: ''
@@ -65,7 +229,7 @@ sections:
   - title: 'Status Update: The Liquid State Framework — An Annotated Inventory of
       Papers on the Post-Westphalian Transition (Anthology on the Future of the Westphalian
       State System, Volume I)'
-    authors: &id008
+    authors: &id028
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24377832
     thumbnail_url: ''
@@ -73,7 +237,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24377832
   - title: 'The Liquid Military Order: Simulating the Evolution of Sovereign Defense
       in Post-Westphalian Cartographies'
-    authors: &id009
+    authors: &id029
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24354669
     thumbnail_url: ''
@@ -81,7 +245,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24354669
   - title: 'The Dhaka Manifold: Operationalising Liquid Legitimacy through Institutional
       Bricolage and Sheaf-Theoretic Governance in Climate-Vulnerable Voids'
-    authors: &id010
+    authors: &id030
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24300211
     thumbnail_url: ''
@@ -90,7 +254,7 @@ sections:
   - title: 'City-Level Sovereign Artificial Intelligence as a Valid Global Digital
       Compact Target: Topology, the Digital Agora and a Verifiable Cryptographic Stack
       for Localising the Compact'
-    authors: &id011
+    authors: &id031
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24342654
     thumbnail_url: ''
@@ -98,7 +262,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24342654
   - title: 'The Architecture of Fluid Institutionalism: A Formal Topology of Post-Westphalian
       Governance'
-    authors: &id012
+    authors: &id032
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24300040
     thumbnail_url: ''
@@ -106,7 +270,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24300040
   - title: 'Cognitive and Semantic Sovereignty in the Global South: A Framework for
       Digital Non-Alignment and Epistemic Agency (Volume II)'
-    authors: &id013
+    authors: &id033
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24299909
     thumbnail_url: ''
@@ -114,7 +278,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24299909
   - title: 'The Architecture of Fluid Institutionalism: South-South Cooperation and
       Fractal Statecraft in the Digital Age'
-    authors: &id014
+    authors: &id034
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24299622
     thumbnail_url: ''
@@ -122,7 +286,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24299622
   - title: 'The Architecture of Fluid Institutionalism: The Algorithmic Leviathan,
       Flow Sovereignty, and the Topological Governance of Dhaka'
-    authors: &id015
+    authors: &id035
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24299431
     thumbnail_url: ''
@@ -130,7 +294,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24299431
   - title: 'The Algorithmic Leviathan as Constitutional Form, Volume II: Operationalising
       the Sheaf-Theoretic State'
-    authors: &id016
+    authors: &id036
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24299263
     thumbnail_url: ''
@@ -138,14 +302,14 @@ sections:
     zenodo_url: https://zenodo.org/records/24299263
   - title: 'Liquid Legitimacy: Pathways from Post-Westphalian Decomposition to Durable
       Fluid Institutions'
-    authors: &id017
+    authors: &id037
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24298686
     thumbnail_url: ''
     doi: 10.5281/zenodo.24298686
     zenodo_url: https://zenodo.org/records/24298686
   - title: Cognitive and Semantic Sovereignty as the New Westphalian Pillar
-    authors: &id018
+    authors: &id038
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24298653
     thumbnail_url: ''
@@ -153,7 +317,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24298653
   - title: 'Fractal Statecraft under Permanent Systemic Instability: A Dual-Core Operating
       System for Liquid Sovereignty'
-    authors: &id019
+    authors: &id039
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24298608
     thumbnail_url: ''
@@ -161,7 +325,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24298608
   - title: 'The Algorithmic Leviathan as Constitutional Form: Encoding the Reserve
       of Humanity into Protocol'
-    authors: &id020
+    authors: &id040
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24298578
     thumbnail_url: ''
@@ -169,7 +333,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24298578
   - title: 'From Territorial Monopoly to Flow Sovereignty: A Formal Topology of the
       Liquid State'
-    authors: &id021
+    authors: &id041
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24298572
     thumbnail_url: ''
@@ -177,7 +341,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24298572
   - title: 'Governing AI Without Governing Speech: The Ontopolitics of the Onopticon,
       Human Rights, and the Global South'
-    authors: &id022
+    authors: &id042
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24239711
     thumbnail_url: ''
@@ -185,7 +349,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24239711
   - title: 'Sovereign AI for Jute, Volume III: Cryptographic Traceability, Earth Observation,
       and Article 6.2 ITMO Monetization in the Bengal Delta'
-    authors: &id023
+    authors: &id043
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24238292
     thumbnail_url: ''
@@ -193,7 +357,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24238292
   - title: 'Traceable Finance for Jute: Connecting Digital Product Passports and Fibre-to-Product
       Traceability to Finance, Credit, Gender Equity and Grower Value Share'
-    authors: &id024
+    authors: &id044
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24237525
     thumbnail_url: ''
@@ -201,7 +365,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24237525
   - title: 'Sovereign AI for Jute: A Triple-Lock Architecture for Traceability, Carbon
       Mapping, Sustainability, Income Equity and Innovation in the Golden Fibre Sector'
-    authors: &id025
+    authors: &id045
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24218888
     thumbnail_url: ''
@@ -210,7 +374,7 @@ sections:
   - title: 'Carbon Emissions, Carbon Borders and Carbon Replacement Finance for Jute:
       Life-Cycle Evidence, Border-Measure Exposure and the Financing Prospects of
       Substituting Jute for Fossil-Based Materials'
-    authors: &id027
+    authors: &id047
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24146228
     thumbnail_url: ''
@@ -218,7 +382,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24146228
   - title: 'Financing the Jute Value Chain and Its Ecosystem Services: Financial and
       Equity Opportunities for the Global South'
-    authors: &id028
+    authors: &id048
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24143797
     thumbnail_url: ''
@@ -226,7 +390,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24143797
   - title: 'Structural Transformation in the Global South: Innovation and Enterprise
       as the New Engines of Development (Volume II)'
-    authors: &id029
+    authors: &id049
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24126744
     thumbnail_url: ''
@@ -234,7 +398,7 @@ sections:
     zenodo_url: https://zenodo.org/records/24126744
   - title: 'The Exhaustion of the Classical Development Toolkit: Aid Transfers, Export-Led
       Catch-Up and the Labour Ladder under Sovereign AI'
-    authors: &id030
+    authors: &id050
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24125614
     thumbnail_url: ''
@@ -242,182 +406,16 @@ sections:
     zenodo_url: https://zenodo.org/records/24125614
   - title: 'The Sovereign Capability Compact: Re-Engineering Official Development
       Assistance for Research, Enterprise, and Sovereign AI in the Global South'
-    authors: &id031
+    authors: &id051
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24048235
     thumbnail_url: ''
     doi: 10.5281/zenodo.24048235
     zenodo_url: https://zenodo.org/records/24048235
-  - title: 'Molecular Computing, Distributed Visceral Neurobiology, and Multiscale
-      Basal Cognition: The Architecture of Biological Intelligence'
-    authors: &id032
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/24047669
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.24047669
-    zenodo_url: https://zenodo.org/records/24047669
-  - title: 'Reimagining Official Development Assistance: Sovereign AI, Industrial
-      Innovation, and Structural Cooperation Reforms in the Global South'
-    authors: &id033
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23944186
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23944186
-    zenodo_url: https://zenodo.org/records/23944186
-  - title: 'Technology as Power (Volume II): Substrate Mechanics, Topological Governance,
-      and the Architecture of Agentic Sovereignty'
-    authors: &id034
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23845785
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23845785
-    zenodo_url: https://zenodo.org/records/23845785
-  - title: 'Technology as Power: Acceleration, Divergence, and the Reconfiguration
-      of Agency'
-    authors: &id035
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23845136
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23845136
-    zenodo_url: https://zenodo.org/records/23845136
-  - title: 'The Sovereign Co-Specialized Helix: A Triple-Lock Theoretical Framework
-      for Governance, Enterprise, and Innovation in the Global South'
-    authors: &id036
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23841583
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23841583
-    zenodo_url: https://zenodo.org/records/23841583
-  - title: 'Sovereign AI Engines for Industry–Academia Linkage: An Integrated Framework
-      for AI-fication of Trade, Investment and Technology Transfer in Bangladesh'
-    authors: &id037
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23832617
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23832617
-    zenodo_url: https://zenodo.org/records/23832617
-  - title: 'Sovereign Land Banking in the Bengal Delta: Khas Land, Private Equity
-      Leasehold, Transit Value Capture and Sovereign AI — A Companion Volume'
-    authors: &id038
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23814864
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23814864
-    zenodo_url: https://zenodo.org/records/23814864
-  - title: 'Sovereign Land Banking in South Asia: Legal Genealogy, Title Mechanics,
-      Financial Architecture, and AI Augmentation'
-    authors: &id039
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23814784
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23814784
-    zenodo_url: https://zenodo.org/records/23814784
-  - title: 'Sovereign Intelligence or Perpetual Rental (Volume III): The Global South
-      Compute Bank (GSCB) — Institutional Charter, Clearinghouse Mechanics, and Reserve
-      Operations for Artificial Intelligence Equity'
-    authors: &id040
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23809598
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23809598
-    zenodo_url: https://zenodo.org/records/23809598
-  - title: 'Sovereign Intelligence or Perpetual Rental (Volume II): A Compendium of
-      Financial Engineering Instruments, Term-Sheet Mechanics, and Sovereign Balance-Sheet
-      Solutions for Global South AI Equity'
-    authors: &id041
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23798014
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23798014
-    zenodo_url: https://zenodo.org/records/23798014
-  - title: 'The Higher-Altitude Equilibrium: The Federal Reserve''s October 2026 Hold,
-      the Neutral-Rate Debate and IS-LM Shift Scenarios to August 2027'
-    authors: &id042
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23781209
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23781209
-    zenodo_url: https://zenodo.org/records/23781209
-  - title: 'Sovereign Intelligence or Perpetual Rental: Financial Engineering, Dual-Core
-      Capital Architectures, and Governance De-Risking for Artificial Intelligence
-      Equity in the Global South'
-    authors: &id043
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23767817
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23767817
-    zenodo_url: https://zenodo.org/records/23767817
-  - title: 'Building, Not Borrowing: Financing Compute for the Developing World'
-    authors: &id045
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23766589
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23766589
-    zenodo_url: https://zenodo.org/records/23766589
-  - title: 'Constitutional Foam: A Critical Anatomical Analysis of an Operator-First
-      Pregeometry'
-    authors: &id046
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23757798
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23757798
-    zenodo_url: https://zenodo.org/records/23757798
-  - title: Comprehensive Innovation and Entrepreneurship Strategy for European Union–Bangladesh
-      Partnerships in the Neural Age
-    authors: &id047
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23744596
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23744596
-    zenodo_url: https://zenodo.org/records/23744596
-  - title: 'Co-Creating a Humane Trading Architecture: Enterprise, Innovation, Digital
-      Sovereignty, Sovereign Artificial Intelligence and Currency Swaps Collateralized
-      by Confirmed Letters of Credit in the Bangladesh–European Union Corridor'
-    authors: &id048
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23743756
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23743756
-    zenodo_url: https://zenodo.org/records/23743756
-  - title: 'Co-Creating a Humane Trading Architecture: Enterprise, Innovation and
-      the Bangladesh–European Union Economic Partnership — A Research Paper on Market
-      Measurement, Digital Sovereignty and Phased Integration'
-    authors: &id049
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23743754
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23743754
-    zenodo_url: https://zenodo.org/records/23743754
-  - title: 'Currency Swaps Collateralized by Confirmed Letters of Credit: A Framework
-      for Generating Foreign-Currency Liquidity, Crowding Out Informal Channels, and
-      Funding Real Enterprise in the Bangladesh–European Union Corridor'
-    authors: &id050
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23743752
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23743752
-    zenodo_url: https://zenodo.org/records/23743752
-  - title: Leveraging European Union Innovation Management Principles for an Innovation-to-Enterprise-to-Scale-up
-      Pipeline Harnessing Bangladesh's Youth Demographic Dividend
-    authors: &id051
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23743750
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23743750
-    zenodo_url: https://zenodo.org/records/23743750
-  - title: 'Sovereign AI in Base of the Pyramid Markets: The Triple-Lock Blueprint
-      for Bangladesh and the Global South — Compute Deserts, the Token Tax, EU Computational
-      Cores and EW-AiRM Risk Governance'
-    authors: &id052
-    - Dr. Syed Muntasir Mamun
-    url: https://zenodo.org/records/23743748
-    thumbnail_url: ''
-    doi: 10.5281/zenodo.23743748
-    zenodo_url: https://zenodo.org/records/23743748
   Books:
   - title: 'Jute by Design: Plastic Replacement, Employment Multipliers and Ecosystem-Wide
       Benefits for the Global South'
-    authors: &id026
+    authors: &id046
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/24151318
     thumbnail_url: ''
@@ -451,7 +449,7 @@ sections:
   Conference Presentations:
   - title: 'Building, Not Borrowing: Financing Compute for the Developing World —
       Presentation Deck for the UNGIS Consultation, 29 October 2026'
-    authors: &id044
+    authors: &id052
     - Dr. Syed Muntasir Mamun
     url: https://zenodo.org/records/23766591
     thumbnail_url: ''
@@ -786,10 +784,174 @@ sections:
     doi: 10.5281/zenodo.22994263
     zenodo_url: https://zenodo.org/records/22994263
 all_publications:
+- title: 'Energy Fracture and Information Geometry: Effective Descent, Dually Flat
+    Markets and the Portfolio Fisher Metric after the 2026 Strait of Hormuz Closure'
+  authors: *id001
+  section: Papers
+  url: https://zenodo.org/records/24641519
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24641519
+  zenodo_url: https://zenodo.org/records/24641519
+- title: 'Agentic Cognitive Ownership under Information Geometry and Consciousness
+    Theories: A Critical Synthesis of Osmani''s Framework'
+  authors: *id002
+  section: Papers
+  url: https://zenodo.org/records/24640366
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24640366
+  zenodo_url: https://zenodo.org/records/24640366
+- title: 'Bridging Biological Efficiency and Neuromorphic Computation: Metal and Molecular
+    Phase States, Neural Network Redesign, and Implications for AI Factories'
+  authors: *id003
+  section: Papers
+  url: https://zenodo.org/records/24636394
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24636394
+  zenodo_url: https://zenodo.org/records/24636394
+- title: 'Electro-Thermal Demand, Conventional Energy Supply, and Effective Descent
+    for a Sovereign AI Factory in Bangladesh (2027–2035): Coupling Sheaf-Theoretic
+    Grid Security with Thermodynamics-Constrained Compute Architecture in the Post-Hormuz
+    Era'
+  authors: *id004
+  section: Papers
+  url: https://zenodo.org/records/24629806
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24629806
+  zenodo_url: https://zenodo.org/records/24629806
+- title: Electro-Thermal Demand, Conventional Energy Supply, and Effective Descent
+    for a Sovereign AI Factory in Bangladesh (2027–2035)
+  authors: *id005
+  section: Papers
+  url: https://zenodo.org/records/24629430
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24629430
+  zenodo_url: https://zenodo.org/records/24629430
+- title: 'Bangladesh Sovereign AI Factory (BSAIF): An Investment-Grade Architecture
+    for Strategic Autonomy, Grid-Interactive Compute, and Post-LDC Competitiveness'
+  authors: *id006
+  section: Papers
+  url: https://zenodo.org/records/24597819
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24597819
+  zenodo_url: https://zenodo.org/records/24597819
+- title: 'Regional Cooperation as Effective Descent: Continuous Correction, Energy-Output
+    Dynamics, and Short-Term Diversification after the 2026 Strait of Hormuz Fracture'
+  authors: *id007
+  section: Papers
+  url: https://zenodo.org/records/24587228
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24587228
+  zenodo_url: https://zenodo.org/records/24587228
+- title: 'Regional Cooperation as Effective Descent: Continuous Correction, a Balanced
+    Energy Mix, and Short-Term Diversification after the 2026 Hormuz Test'
+  authors: *id008
+  section: Papers
+  url: https://zenodo.org/records/24584619
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24584619
+  zenodo_url: https://zenodo.org/records/24584619
+- title: 'Muted Distillation, Agentic Epistemologies, and the August 2027 Horizon:
+    A Critical Synthesis of Token-Efficient Agent Training, Emerging Knowledge Frameworks,
+    and Cryptographic Timelines'
+  authors: *id009
+  section: Papers
+  url: https://zenodo.org/records/24584106
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24584106
+  zenodo_url: https://zenodo.org/records/24584106
+- title: 'Architectures of Sovereign AI in the Neural Age: Epistemic Agency, Managed
+    Interdependence, and an Empirical Stress-Test of the 2027 Horizon'
+  authors: *id010
+  section: Papers
+  url: https://zenodo.org/records/24548002
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24548002
+  zenodo_url: https://zenodo.org/records/24548002
+- title: 'Architectures of Sovereign AI in the Neural Age: Epistemic Agency, Managed
+    Interdependence, and the 2027 Horizon'
+  authors: *id011
+  section: Papers
+  url: https://zenodo.org/records/24547226
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24547226
+  zenodo_url: https://zenodo.org/records/24547226
+- title: 'Digital Twins for AI Factories: An Information-Geometric and Sovereign-Compute
+    Framework for Planning, Energy-Constrained Operation and Lifecycle Optimisation'
+  authors: *id012
+  section: Papers
+  url: https://zenodo.org/records/24544080
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24544080
+  zenodo_url: https://zenodo.org/records/24544080
+- title: 'Palimpsestic Sovereignty: Data Security, Memory Theft, and Cognitive Data
+    Wars in the Long-Horizon Agentic Era'
+  authors: *id013
+  section: Papers
+  url: https://zenodo.org/records/24490333
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24490333
+  zenodo_url: https://zenodo.org/records/24490333
+- title: 'Residual Risk and Contestable Deployment: Post-Quantum Erasure, Authorized-Action
+    Boundaries, and Dual-Core Statecraft in Practice'
+  authors: *id014
+  section: Papers
+  url: https://zenodo.org/records/24489809
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24489809
+  zenodo_url: https://zenodo.org/records/24489809
+- title: 'Palimpsestic Sovereignty: The Security Trilemma, Expanded Attack Vectors,
+    and Case-Study Annexes'
+  authors: *id015
+  section: Papers
+  url: https://zenodo.org/records/24487001
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24487001
+  zenodo_url: https://zenodo.org/records/24487001
+- title: 'Palimpsestic Sovereignty: The Security Trilemma, Data Warfare, and Data
+    Security in the Long-Horizon Agentic Era'
+  authors: *id016
+  section: Papers
+  url: https://zenodo.org/records/24486905
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24486905
+  zenodo_url: https://zenodo.org/records/24486905
+- title: 'Governing Palimpsestic Memory: Implications and Synthesis across the Epistemic
+    Vertical'
+  authors: *id017
+  section: Papers
+  url: https://zenodo.org/records/24477507
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24477507
+  zenodo_url: https://zenodo.org/records/24477507
+- title: 'Palimpsestic Memory for Long-Horizon Agents: A Formal Model and Architectural
+    Proposal'
+  authors: *id018
+  section: Papers
+  url: https://zenodo.org/records/24477488
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24477488
+  zenodo_url: https://zenodo.org/records/24477488
+- title: 'Epistemic Architectures of Agent Memory: From Index-Free Logs to Governed
+    Consolidation'
+  authors: *id019
+  section: Papers
+  url: https://zenodo.org/records/24471183
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24471183
+  zenodo_url: https://zenodo.org/records/24471183
+- title: 'Organised Data Warriors and Contestable Security Constructors under Permanent
+    Systemic Instability: Operational Architectures, Attribution Economies, and Dual-Core
+    Containment (Volume II)'
+  authors: *id020
+  section: Papers
+  url: https://zenodo.org/records/24433738
+  thumbnail_url: ''
+  doi: 10.5281/zenodo.24433738
+  zenodo_url: https://zenodo.org/records/24433738
 - title: 'Data Marauders and Organised Data Warriors for Hire in the Liquid Order:
     From Historical Private Force to Algorithmic Neo-Contractors and the Rise of Contestable
     Security Constructors'
-  authors: *id001
+  authors: *id021
   section: Papers
   url: https://zenodo.org/records/24425707
   thumbnail_url: ''
@@ -798,7 +960,7 @@ all_publications:
 - title: 'On Recent Claims Concerning the Riemann Hypothesis and the Generalized Riemann
     Hypothesis: A Comparative Analysis of the Alpöge–Claude Formalization and the
     Masullo Manuscript (November 2026)'
-  authors: *id002
+  authors: *id022
   section: Papers
   url: https://zenodo.org/records/24419483
   thumbnail_url: ''
@@ -806,7 +968,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24419483
 - title: 'Global Weapons Production, Autonomous Systems, and Resilient Kill-Web Architectures:
     A Comprehensive Academic Survey'
-  authors: *id003
+  authors: *id023
   section: Papers
   url: https://zenodo.org/records/24397171
   thumbnail_url: ''
@@ -815,7 +977,7 @@ all_publications:
 - title: 'Production, Trade and Localisation of Autonomous Weapons Systems under Liquid
     Statecraft: Decentralised Customisation, Sovereign AI for Unit-Level Autonomy,
     and Resilient Communications Architectures'
-  authors: *id004
+  authors: *id024
   section: Papers
   url: https://zenodo.org/records/24393495
   thumbnail_url: ''
@@ -823,7 +985,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24393495
 - title: 'Beyond the Westphalian Monopoly: Trans-Sovereign Force, Algorithmic Neo-Contractors,
     and the Architecture of Liquid Statecraft'
-  authors: *id005
+  authors: *id025
   section: Papers
   url: https://zenodo.org/records/24384911
   thumbnail_url: ''
@@ -832,7 +994,7 @@ all_publications:
 - title: 'Catallactic Statecraft in Tokenised Subsistence Economies: The Structural
     Failure of Keynesian and Monetarist Stabilisation, Austrian Capital-Structure
     Mechanics, Dual-Core Finance, and EPI–EVI Boundary Governance'
-  authors: *id006
+  authors: *id026
   section: Papers
   url: https://zenodo.org/records/24378928
   thumbnail_url: ''
@@ -840,7 +1002,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24378928
 - title: 'The Liquid Sovereign: Flow Sovereignty, the Reserve of Humanity and the
     Defence of Republics in Post-Westphalian Cartographies'
-  authors: *id007
+  authors: *id027
   section: Papers
   url: https://zenodo.org/records/24378053
   thumbnail_url: ''
@@ -849,7 +1011,7 @@ all_publications:
 - title: 'Status Update: The Liquid State Framework — An Annotated Inventory of Papers
     on the Post-Westphalian Transition (Anthology on the Future of the Westphalian
     State System, Volume I)'
-  authors: *id008
+  authors: *id028
   section: Papers
   url: https://zenodo.org/records/24377832
   thumbnail_url: ''
@@ -857,7 +1019,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24377832
 - title: 'The Liquid Military Order: Simulating the Evolution of Sovereign Defense
     in Post-Westphalian Cartographies'
-  authors: *id009
+  authors: *id029
   section: Papers
   url: https://zenodo.org/records/24354669
   thumbnail_url: ''
@@ -865,7 +1027,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24354669
 - title: 'The Dhaka Manifold: Operationalising Liquid Legitimacy through Institutional
     Bricolage and Sheaf-Theoretic Governance in Climate-Vulnerable Voids'
-  authors: *id010
+  authors: *id030
   section: Papers
   url: https://zenodo.org/records/24300211
   thumbnail_url: ''
@@ -874,7 +1036,7 @@ all_publications:
 - title: 'City-Level Sovereign Artificial Intelligence as a Valid Global Digital Compact
     Target: Topology, the Digital Agora and a Verifiable Cryptographic Stack for Localising
     the Compact'
-  authors: *id011
+  authors: *id031
   section: Papers
   url: https://zenodo.org/records/24342654
   thumbnail_url: ''
@@ -882,7 +1044,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24342654
 - title: 'The Architecture of Fluid Institutionalism: A Formal Topology of Post-Westphalian
     Governance'
-  authors: *id012
+  authors: *id032
   section: Papers
   url: https://zenodo.org/records/24300040
   thumbnail_url: ''
@@ -890,7 +1052,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24300040
 - title: 'Cognitive and Semantic Sovereignty in the Global South: A Framework for
     Digital Non-Alignment and Epistemic Agency (Volume II)'
-  authors: *id013
+  authors: *id033
   section: Papers
   url: https://zenodo.org/records/24299909
   thumbnail_url: ''
@@ -898,7 +1060,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24299909
 - title: 'The Architecture of Fluid Institutionalism: South-South Cooperation and
     Fractal Statecraft in the Digital Age'
-  authors: *id014
+  authors: *id034
   section: Papers
   url: https://zenodo.org/records/24299622
   thumbnail_url: ''
@@ -906,7 +1068,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24299622
 - title: 'The Architecture of Fluid Institutionalism: The Algorithmic Leviathan, Flow
     Sovereignty, and the Topological Governance of Dhaka'
-  authors: *id015
+  authors: *id035
   section: Papers
   url: https://zenodo.org/records/24299431
   thumbnail_url: ''
@@ -914,7 +1076,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24299431
 - title: 'The Algorithmic Leviathan as Constitutional Form, Volume II: Operationalising
     the Sheaf-Theoretic State'
-  authors: *id016
+  authors: *id036
   section: Papers
   url: https://zenodo.org/records/24299263
   thumbnail_url: ''
@@ -922,14 +1084,14 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24299263
 - title: 'Liquid Legitimacy: Pathways from Post-Westphalian Decomposition to Durable
     Fluid Institutions'
-  authors: *id017
+  authors: *id037
   section: Papers
   url: https://zenodo.org/records/24298686
   thumbnail_url: ''
   doi: 10.5281/zenodo.24298686
   zenodo_url: https://zenodo.org/records/24298686
 - title: Cognitive and Semantic Sovereignty as the New Westphalian Pillar
-  authors: *id018
+  authors: *id038
   section: Papers
   url: https://zenodo.org/records/24298653
   thumbnail_url: ''
@@ -937,7 +1099,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24298653
 - title: 'Fractal Statecraft under Permanent Systemic Instability: A Dual-Core Operating
     System for Liquid Sovereignty'
-  authors: *id019
+  authors: *id039
   section: Papers
   url: https://zenodo.org/records/24298608
   thumbnail_url: ''
@@ -945,7 +1107,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24298608
 - title: 'The Algorithmic Leviathan as Constitutional Form: Encoding the Reserve of
     Humanity into Protocol'
-  authors: *id020
+  authors: *id040
   section: Papers
   url: https://zenodo.org/records/24298578
   thumbnail_url: ''
@@ -953,7 +1115,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24298578
 - title: 'From Territorial Monopoly to Flow Sovereignty: A Formal Topology of the
     Liquid State'
-  authors: *id021
+  authors: *id041
   section: Papers
   url: https://zenodo.org/records/24298572
   thumbnail_url: ''
@@ -961,7 +1123,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24298572
 - title: 'Governing AI Without Governing Speech: The Ontopolitics of the Onopticon,
     Human Rights, and the Global South'
-  authors: *id022
+  authors: *id042
   section: Papers
   url: https://zenodo.org/records/24239711
   thumbnail_url: ''
@@ -969,7 +1131,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24239711
 - title: 'Sovereign AI for Jute, Volume III: Cryptographic Traceability, Earth Observation,
     and Article 6.2 ITMO Monetization in the Bengal Delta'
-  authors: *id023
+  authors: *id043
   section: Papers
   url: https://zenodo.org/records/24238292
   thumbnail_url: ''
@@ -977,7 +1139,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24238292
 - title: 'Traceable Finance for Jute: Connecting Digital Product Passports and Fibre-to-Product
     Traceability to Finance, Credit, Gender Equity and Grower Value Share'
-  authors: *id024
+  authors: *id044
   section: Papers
   url: https://zenodo.org/records/24237525
   thumbnail_url: ''
@@ -985,7 +1147,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24237525
 - title: 'Sovereign AI for Jute: A Triple-Lock Architecture for Traceability, Carbon
     Mapping, Sustainability, Income Equity and Innovation in the Golden Fibre Sector'
-  authors: *id025
+  authors: *id045
   section: Papers
   url: https://zenodo.org/records/24218888
   thumbnail_url: ''
@@ -993,7 +1155,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24218888
 - title: 'Jute by Design: Plastic Replacement, Employment Multipliers and Ecosystem-Wide
     Benefits for the Global South'
-  authors: *id026
+  authors: *id046
   section: Books
   url: https://zenodo.org/records/24151318
   thumbnail_url: ''
@@ -1002,7 +1164,7 @@ all_publications:
 - title: 'Carbon Emissions, Carbon Borders and Carbon Replacement Finance for Jute:
     Life-Cycle Evidence, Border-Measure Exposure and the Financing Prospects of Substituting
     Jute for Fossil-Based Materials'
-  authors: *id027
+  authors: *id047
   section: Papers
   url: https://zenodo.org/records/24146228
   thumbnail_url: ''
@@ -1010,7 +1172,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24146228
 - title: 'Financing the Jute Value Chain and Its Ecosystem Services: Financial and
     Equity Opportunities for the Global South'
-  authors: *id028
+  authors: *id048
   section: Papers
   url: https://zenodo.org/records/24143797
   thumbnail_url: ''
@@ -1018,7 +1180,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24143797
 - title: 'Structural Transformation in the Global South: Innovation and Enterprise
     as the New Engines of Development (Volume II)'
-  authors: *id029
+  authors: *id049
   section: Papers
   url: https://zenodo.org/records/24126744
   thumbnail_url: ''
@@ -1026,7 +1188,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24126744
 - title: 'The Exhaustion of the Classical Development Toolkit: Aid Transfers, Export-Led
     Catch-Up and the Labour Ladder under Sovereign AI'
-  authors: *id030
+  authors: *id050
   section: Papers
   url: https://zenodo.org/records/24125614
   thumbnail_url: ''
@@ -1034,7 +1196,7 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24125614
 - title: 'The Sovereign Capability Compact: Re-Engineering Official Development Assistance
     for Research, Enterprise, and Sovereign AI in the Global South'
-  authors: *id031
+  authors: *id051
   section: Papers
   url: https://zenodo.org/records/24048235
   thumbnail_url: ''
@@ -1042,7 +1204,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24048235
 - title: 'Molecular Computing, Distributed Visceral Neurobiology, and Multiscale Basal
     Cognition: The Architecture of Biological Intelligence'
-  authors: *id032
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/24047669
   thumbnail_url: ''
@@ -1050,7 +1213,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/24047669
 - title: 'Reimagining Official Development Assistance: Sovereign AI, Industrial Innovation,
     and Structural Cooperation Reforms in the Global South'
-  authors: *id033
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23944186
   thumbnail_url: ''
@@ -1058,7 +1222,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23944186
 - title: 'Technology as Power (Volume II): Substrate Mechanics, Topological Governance,
     and the Architecture of Agentic Sovereignty'
-  authors: *id034
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23845785
   thumbnail_url: ''
@@ -1066,7 +1231,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23845785
 - title: 'Technology as Power: Acceleration, Divergence, and the Reconfiguration of
     Agency'
-  authors: *id035
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23845136
   thumbnail_url: ''
@@ -1074,7 +1240,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23845136
 - title: 'The Sovereign Co-Specialized Helix: A Triple-Lock Theoretical Framework
     for Governance, Enterprise, and Innovation in the Global South'
-  authors: *id036
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23841583
   thumbnail_url: ''
@@ -1082,7 +1249,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23841583
 - title: 'Sovereign AI Engines for Industry–Academia Linkage: An Integrated Framework
     for AI-fication of Trade, Investment and Technology Transfer in Bangladesh'
-  authors: *id037
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23832617
   thumbnail_url: ''
@@ -1090,7 +1258,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23832617
 - title: 'Sovereign Land Banking in the Bengal Delta: Khas Land, Private Equity Leasehold,
     Transit Value Capture and Sovereign AI — A Companion Volume'
-  authors: *id038
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23814864
   thumbnail_url: ''
@@ -1098,7 +1267,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23814864
 - title: 'Sovereign Land Banking in South Asia: Legal Genealogy, Title Mechanics,
     Financial Architecture, and AI Augmentation'
-  authors: *id039
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23814784
   thumbnail_url: ''
@@ -1107,7 +1277,8 @@ all_publications:
 - title: 'Sovereign Intelligence or Perpetual Rental (Volume III): The Global South
     Compute Bank (GSCB) — Institutional Charter, Clearinghouse Mechanics, and Reserve
     Operations for Artificial Intelligence Equity'
-  authors: *id040
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23809598
   thumbnail_url: ''
@@ -1116,7 +1287,8 @@ all_publications:
 - title: 'Sovereign Intelligence or Perpetual Rental (Volume II): A Compendium of
     Financial Engineering Instruments, Term-Sheet Mechanics, and Sovereign Balance-Sheet
     Solutions for Global South AI Equity'
-  authors: *id041
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23798014
   thumbnail_url: ''
@@ -1124,7 +1296,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23798014
 - title: 'The Higher-Altitude Equilibrium: The Federal Reserve''s October 2026 Hold,
     the Neutral-Rate Debate and IS-LM Shift Scenarios to August 2027'
-  authors: *id042
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23781209
   thumbnail_url: ''
@@ -1133,7 +1306,8 @@ all_publications:
 - title: 'Sovereign Intelligence or Perpetual Rental: Financial Engineering, Dual-Core
     Capital Architectures, and Governance De-Risking for Artificial Intelligence Equity
     in the Global South'
-  authors: *id043
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23767817
   thumbnail_url: ''
@@ -1141,14 +1315,15 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23767817
 - title: 'Building, Not Borrowing: Financing Compute for the Developing World — Presentation
     Deck for the UNGIS Consultation, 29 October 2026'
-  authors: *id044
+  authors: *id052
   section: Conference Presentations
   url: https://zenodo.org/records/23766591
   thumbnail_url: ''
   doi: 10.5281/zenodo.23766591
   zenodo_url: https://zenodo.org/records/23766591
 - title: 'Building, Not Borrowing: Financing Compute for the Developing World'
-  authors: *id045
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23766589
   thumbnail_url: ''
@@ -1156,7 +1331,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23766589
 - title: 'Constitutional Foam: A Critical Anatomical Analysis of an Operator-First
     Pregeometry'
-  authors: *id046
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23757798
   thumbnail_url: ''
@@ -1164,7 +1340,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23757798
 - title: Comprehensive Innovation and Entrepreneurship Strategy for European Union–Bangladesh
     Partnerships in the Neural Age
-  authors: *id047
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23744596
   thumbnail_url: ''
@@ -1173,7 +1350,8 @@ all_publications:
 - title: 'Co-Creating a Humane Trading Architecture: Enterprise, Innovation, Digital
     Sovereignty, Sovereign Artificial Intelligence and Currency Swaps Collateralized
     by Confirmed Letters of Credit in the Bangladesh–European Union Corridor'
-  authors: *id048
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23743756
   thumbnail_url: ''
@@ -1182,7 +1360,8 @@ all_publications:
 - title: 'Co-Creating a Humane Trading Architecture: Enterprise, Innovation and the
     Bangladesh–European Union Economic Partnership — A Research Paper on Market Measurement,
     Digital Sovereignty and Phased Integration'
-  authors: *id049
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23743754
   thumbnail_url: ''
@@ -1191,7 +1370,8 @@ all_publications:
 - title: 'Currency Swaps Collateralized by Confirmed Letters of Credit: A Framework
     for Generating Foreign-Currency Liquidity, Crowding Out Informal Channels, and
     Funding Real Enterprise in the Bangladesh–European Union Corridor'
-  authors: *id050
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23743752
   thumbnail_url: ''
@@ -1199,7 +1379,8 @@ all_publications:
   zenodo_url: https://zenodo.org/records/23743752
 - title: Leveraging European Union Innovation Management Principles for an Innovation-to-Enterprise-to-Scale-up
     Pipeline Harnessing Bangladesh's Youth Demographic Dividend
-  authors: *id051
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23743750
   thumbnail_url: ''
@@ -1208,7 +1389,8 @@ all_publications:
 - title: 'Sovereign AI in Base of the Pyramid Markets: The Triple-Lock Blueprint for
     Bangladesh and the Global South — Compute Deserts, the Token Tax, EU Computational
     Cores and EW-AiRM Risk Governance'
-  authors: *id052
+  authors:
+  - Dr. Syed Muntasir Mamun
   section: Papers
   url: https://zenodo.org/records/23743748
   thumbnail_url: ''
